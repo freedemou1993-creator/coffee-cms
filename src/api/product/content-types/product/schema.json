@@ -39,6 +39,9 @@
         "videos",
         "audios"
       ]
+    },
+    "sku": {
+      "type": "string"
     }
   }
 }
